@@ -1,0 +1,71 @@
+# ==========================================================
+# Anotações pessoais e dados de conta (contêm chaves e dados sensíveis)
+# ==========================================================
+anotacoes_do_projeto.txt
+Conta do projeto azure.txt
+anotacoes*.txt
+*conta*.txt
+notas/
+rascunhos/
+
+# ==========================================================
+# Segredos e credenciais
+# ==========================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+credentials*.json
+service-account*.json
+*-sa-key*.json
+gcp-key*.json
+.databrickscfg
+.azure/
+
+# ==========================================================
+# Python
+# ==========================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ==========================================================
+# Databricks / Spark (artefatos locais)
+# ==========================================================
+.databricks/
+spark-warehouse/
+metastore_db/
+derby.log
+_checkpoint/
+_schema/
+
+# ==========================================================
+# Dados locais (o dado fica no Data Lake, não no repositório)
+# ==========================================================
+data/
+*.csv
+*.parquet
+*.json.gz
+
+# ==========================================================
+# Editores e sistema operacional
+# ==========================================================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================================
+# Claude Code (configurações locais)
+# ==========================================================
+.claude/settings.local.json
