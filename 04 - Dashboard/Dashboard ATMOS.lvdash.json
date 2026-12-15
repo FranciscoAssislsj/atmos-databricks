@@ -93,8 +93,8 @@
                       "expression": "`ano`"
                     },
                     {
-                      "name": "avg(precipitacao_total_mm)",
-                      "expression": "AVG(`precipitacao_total_mm`)"
+                      "name": "sum(precipitacao_total_mm)",
+                      "expression": "SUM(`precipitacao_total_mm`)"
                     }
                   ],
                   "disaggregated": false
@@ -120,7 +120,7 @@
                   }
                 },
                 "y": {
-                  "fieldName": "avg(precipitacao_total_mm)",
+                  "fieldName": "sum(precipitacao_total_mm)",
                   "displayName": "Média de precipitação (mm)",
                   "scale": {
                     "type": "quantitative"
@@ -142,7 +142,7 @@
           "position": {
             "x": 0,
             "y": 1,
-            "width": 6,
+            "width": 12,
             "height": 6
           }
         },
@@ -168,8 +168,8 @@
                       "expression": "`ano`"
                     },
                     {
-                      "name": "avg(temperatura_media_c)",
-                      "expression": "AVG(`temperatura_media_c`)"
+                      "name": "sum(temperatura_media_c)",
+                      "expression": "SUM(`temperatura_media_c`)"
                     }
                   ],
                   "cubeGroupingSets": {
@@ -242,7 +242,7 @@
                   "displayAs": "columns",
                   "fields": [
                     {
-                      "fieldName": "avg(temperatura_media_c)",
+                      "fieldName": "sum(temperatura_media_c)",
                       "cellType": "text",
                       "displayName": "Temperatura média (°C)"
                     }
@@ -255,10 +255,10 @@
             }
           },
           "position": {
-            "x": 6,
-            "y": 1,
-            "width": 6,
-            "height": 10
+            "x": 0,
+            "y": 7,
+            "width": 12,
+            "height": 6
           }
         }
       ],
